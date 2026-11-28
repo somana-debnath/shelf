@@ -1,0 +1,701 @@
+[
+  {
+    "id": "01-cloud-milk-cleanser",
+    "file": "public/samples/01-cloud-milk-cleanser.jpg",
+    "name": "Cloud Milk Cleanser",
+    "brand": "Oat & Ivy",
+    "difficulty": "clean",
+    "type": "cleanser",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "cocamidopropyl-betaine",
+      "sodium-cocoyl-glycinate",
+      "colloidal-oatmeal",
+      "panthenol",
+      "allantoin",
+      "ceramide-np",
+      "sodium-pca",
+      "xanthan-gum",
+      "citric-acid",
+      "phenoxyethanol",
+      "ethylhexylglycerin"
+    ],
+    "actives": []
+  },
+  {
+    "id": "02-clarifying-gel-wash",
+    "file": "public/samples/02-clarifying-gel-wash.jpg",
+    "name": "Clarifying Gel Wash",
+    "brand": "Lumen Lab",
+    "difficulty": "everyday",
+    "type": "cleanser",
+    "ingredients": [
+      "water",
+      "sodium-laureth-sulfate",
+      "cocamidopropyl-betaine",
+      "salicylic-acid",
+      "glycerin",
+      "niacinamide",
+      "zinc-pca",
+      "sodium-chloride",
+      "polysorbate-20",
+      "sodium-benzoate",
+      "disodium-edta",
+      "parfum",
+      "limonene"
+    ],
+    "actives": [
+      "bha",
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "03-barrier-foaming-cleanser",
+    "file": "public/samples/03-barrier-foaming-cleanser.jpg",
+    "name": "Barrier Foaming Cleanser",
+    "brand": "Northfold",
+    "difficulty": "tough",
+    "type": "cleanser",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "sodium-lauroyl-methyl-isethionate",
+      "coco-glucoside",
+      "decyl-glucoside",
+      "ceramide-np",
+      "ceramide-ap",
+      "ceramide-eop",
+      "cholesterol",
+      "phytosphingosine",
+      "sodium-hyaluronate",
+      "carbomer",
+      "sodium-hydroxide",
+      "phenoxyethanol"
+    ],
+    "actives": []
+  },
+  {
+    "id": "04-silk-cleansing-oil",
+    "file": "public/samples/04-silk-cleansing-oil.jpg",
+    "name": "Silk Cleansing Oil",
+    "brand": "Petal Logic",
+    "difficulty": "clean",
+    "type": "cleanser",
+    "ingredients": [
+      "caprylic-capric-triglyceride",
+      "helianthus-annuus-seed-oil",
+      "simmondsia-chinensis-seed-oil",
+      "polysorbate-80",
+      "squalane",
+      "tocopherol",
+      "rosmarinus-officinalis-leaf-extract",
+      "parfum",
+      "linalool"
+    ],
+    "actives": []
+  },
+  {
+    "id": "05-enzyme-cleanser",
+    "file": "public/samples/05-enzyme-cleanser.jpg",
+    "name": "Brightening Enzyme Cleanser",
+    "brand": "Dewline",
+    "difficulty": "everyday",
+    "type": "cleanser",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "sodium-methyl-cocoyl-taurate",
+      "lactic-acid",
+      "papain",
+      "betaine",
+      "sodium-lactate",
+      "acrylates-c10-30-alkyl-acrylate-crosspolymer",
+      "sodium-hydroxide",
+      "disodium-edta",
+      "phenoxyethanol",
+      "potassium-sorbate"
+    ],
+    "actives": [
+      "aha"
+    ]
+  },
+  {
+    "id": "06-glow-tonic",
+    "file": "public/samples/06-glow-tonic.jpg",
+    "name": "Glow Tonic",
+    "brand": "Halo Botanics",
+    "difficulty": "clean",
+    "type": "toner",
+    "ingredients": [
+      "water",
+      "glycolic-acid",
+      "aloe-barbadensis-leaf-juice",
+      "glycerin",
+      "hamamelis-virginiana-water",
+      "sodium-hydroxide",
+      "panthenol",
+      "butylene-glycol",
+      "allantoin",
+      "polysorbate-20",
+      "phenoxyethanol",
+      "sodium-benzoate"
+    ],
+    "actives": [
+      "aha"
+    ]
+  },
+  {
+    "id": "07-calm-hydrating-toner",
+    "file": "public/samples/07-calm-hydrating-toner.jpg",
+    "name": "Calm Hydrating Toner",
+    "brand": "Oat & Ivy",
+    "difficulty": "everyday",
+    "type": "toner",
+    "ingredients": [
+      "water",
+      "butylene-glycol",
+      "glycerin",
+      "centella-asiatica-extract",
+      "sodium-hyaluronate",
+      "betaine",
+      "panthenol",
+      "allantoin",
+      "madecassoside",
+      "1-2-hexanediol",
+      "disodium-edta"
+    ],
+    "actives": []
+  },
+  {
+    "id": "08-pore-refining-liquid",
+    "file": "public/samples/08-pore-refining-liquid.jpg",
+    "name": "Pore Refining Liquid",
+    "brand": "Lumen Lab",
+    "difficulty": "tough",
+    "type": "toner",
+    "ingredients": [
+      "water",
+      "methylpropanediol",
+      "butylene-glycol",
+      "salicylic-acid",
+      "polysorbate-20",
+      "camellia-sinensis-leaf-extract",
+      "sodium-hydroxide",
+      "citric-acid",
+      "trisodium-ethylenediamine-disuccinate"
+    ],
+    "actives": [
+      "bha"
+    ]
+  },
+  {
+    "id": "09-pha-essence-toner",
+    "file": "public/samples/09-pha-essence-toner.jpg",
+    "name": "Soft Peel PHA Toner",
+    "brand": "Fernhaus",
+    "difficulty": "everyday",
+    "type": "toner",
+    "ingredients": [
+      "water",
+      "gluconolactone",
+      "glycerin",
+      "propanediol",
+      "trehalose",
+      "sodium-hyaluronate",
+      "beta-glucan",
+      "sodium-hydroxide",
+      "ethylhexylglycerin",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "pha"
+    ]
+  },
+  {
+    "id": "10-vitamin-c-serum",
+    "file": "public/samples/10-vitamin-c-serum.jpg",
+    "name": "Radiance C15 Serum",
+    "brand": "Dewline",
+    "difficulty": "clean",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "ascorbic-acid",
+      "ethoxydiglycol",
+      "propylene-glycol",
+      "glycerin",
+      "ferulic-acid",
+      "tocopherol",
+      "sodium-hyaluronate",
+      "polysorbate-80",
+      "triethanolamine",
+      "phenoxyethanol",
+      "sodium-benzoate"
+    ],
+    "actives": [
+      "vitamin-c"
+    ]
+  },
+  {
+    "id": "11-niacinamide-zinc",
+    "file": "public/samples/11-niacinamide-zinc.jpg",
+    "name": "Niacinamide 10% + Zinc 1%",
+    "brand": "Northfold",
+    "difficulty": "everyday",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "niacinamide",
+      "pentylene-glycol",
+      "zinc-pca",
+      "xanthan-gum",
+      "ethoxydiglycol",
+      "phenoxyethanol",
+      "chlorphenesin"
+    ],
+    "actives": [
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "12-retinol-night-serum",
+    "file": "public/samples/12-retinol-night-serum.jpg",
+    "name": "Retinol 0.3% Night Serum",
+    "brand": "Halo Botanics",
+    "difficulty": "tough",
+    "type": "serum",
+    "ingredients": [
+      "squalane",
+      "caprylic-capric-triglyceride",
+      "retinol",
+      "bakuchiol",
+      "tocopherol",
+      "simmondsia-chinensis-seed-oil",
+      "bisabolol",
+      "rosmarinus-officinalis-leaf-extract"
+    ],
+    "actives": [
+      "retinoid"
+    ]
+  },
+  {
+    "id": "13-hyaluronic-serum",
+    "file": "public/samples/13-hyaluronic-serum.jpg",
+    "name": "Hyaluronic Water Serum",
+    "brand": "Petal Logic",
+    "difficulty": "clean",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "sodium-hyaluronate",
+      "hydrolyzed-hyaluronic-acid",
+      "sodium-acetylated-hyaluronate",
+      "panthenol",
+      "glycerin",
+      "pentylene-glycol",
+      "polyglutamic-acid",
+      "trehalose",
+      "ethylhexylglycerin",
+      "phenoxyethanol"
+    ],
+    "actives": []
+  },
+  {
+    "id": "14-peptide-serum",
+    "file": "public/samples/14-peptide-serum.jpg",
+    "name": "Peptide Firming Serum",
+    "brand": "Fernhaus",
+    "difficulty": "everyday",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "butylene-glycol",
+      "acetyl-hexapeptide-8",
+      "palmitoyl-tripeptide-1",
+      "palmitoyl-tetrapeptide-7",
+      "copper-tripeptide-1",
+      "sodium-hyaluronate",
+      "carbomer",
+      "polysorbate-20",
+      "phenoxyethanol"
+    ],
+    "actives": []
+  },
+  {
+    "id": "15-retinoid-emulsion",
+    "file": "public/samples/15-retinoid-emulsion.jpg",
+    "name": "Gentle Retinoid 2% Emulsion",
+    "brand": "Lumen Lab",
+    "difficulty": "everyday",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "squalane",
+      "glycerin",
+      "hydroxypinacolone-retinoate",
+      "caprylic-capric-triglyceride",
+      "cetyl-alcohol",
+      "polysorbate-20",
+      "tocopherol",
+      "xanthan-gum",
+      "phenoxyethanol",
+      "chlorphenesin"
+    ],
+    "actives": [
+      "retinoid"
+    ]
+  },
+  {
+    "id": "16-aha-resurfacing-serum",
+    "file": "public/samples/16-aha-resurfacing-serum.jpg",
+    "name": "Overnight AHA 10% Serum",
+    "brand": "Dewline",
+    "difficulty": "tough",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "lactic-acid",
+      "glycolic-acid",
+      "mandelic-acid",
+      "propanediol",
+      "sodium-hydroxide",
+      "allantoin",
+      "panthenol",
+      "sodium-hyaluronate",
+      "xanthan-gum",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "aha"
+    ]
+  },
+  {
+    "id": "17-tranexamic-serum",
+    "file": "public/samples/17-tranexamic-serum.jpg",
+    "name": "Even Tone Serum",
+    "brand": "Oat & Ivy",
+    "difficulty": "clean",
+    "type": "serum",
+    "ingredients": [
+      "water",
+      "tranexamic-acid",
+      "niacinamide",
+      "alpha-arbutin",
+      "glycerin",
+      "propanediol",
+      "glycyrrhiza-glabra-root-extract",
+      "sodium-hyaluronate",
+      "hydroxyethylcellulose",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "18-antioxidant-oil-serum",
+    "file": "public/samples/18-antioxidant-oil-serum.jpg",
+    "name": "Antioxidant C Oil Serum",
+    "brand": "Halo Botanics",
+    "difficulty": "everyday",
+    "type": "serum",
+    "ingredients": [
+      "caprylic-capric-triglyceride",
+      "tetrahexyldecyl-ascorbate",
+      "squalane",
+      "tocopherol",
+      "ferulic-acid",
+      "resveratrol",
+      "rosa-canina-fruit-oil",
+      "parfum"
+    ],
+    "actives": [
+      "vitamin-c"
+    ]
+  },
+  {
+    "id": "19-bpo-spot-gel",
+    "file": "public/samples/19-bpo-spot-gel.jpg",
+    "name": "Blemish Spot Gel",
+    "brand": "Northfold",
+    "difficulty": "clean",
+    "type": "treatment",
+    "ingredients": [
+      "water",
+      "benzoyl-peroxide",
+      "glycerin",
+      "carbomer",
+      "sodium-hydroxide",
+      "allantoin",
+      "disodium-edta",
+      "propylene-glycol",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "benzoyl-peroxide"
+    ]
+  },
+  {
+    "id": "20-azelaic-booster",
+    "file": "public/samples/20-azelaic-booster.jpg",
+    "name": "Azelaic Acid 10%",
+    "brand": "Fernhaus",
+    "difficulty": "everyday",
+    "type": "treatment",
+    "ingredients": [
+      "water",
+      "azelaic-acid",
+      "dimethicone",
+      "isododecane",
+      "cetearyl-alcohol",
+      "glycerin",
+      "polysorbate-60",
+      "bisabolol",
+      "allantoin",
+      "xanthan-gum",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "azelaic-acid"
+    ]
+  },
+  {
+    "id": "21-adapalene-gel",
+    "file": "public/samples/21-adapalene-gel.jpg",
+    "name": "Adapalene Gel 0.1%",
+    "brand": "Lumen Lab",
+    "difficulty": "tough",
+    "type": "treatment",
+    "ingredients": [
+      "water",
+      "adapalene",
+      "carbomer",
+      "propylene-glycol",
+      "methylparaben",
+      "disodium-edta",
+      "sodium-hydroxide"
+    ],
+    "actives": [
+      "retinoid"
+    ]
+  },
+  {
+    "id": "22-ceramide-barrier-cream",
+    "file": "public/samples/22-ceramide-barrier-cream.jpg",
+    "name": "Ceramide Barrier Cream",
+    "brand": "Northfold",
+    "difficulty": "clean",
+    "type": "moisturizer",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "cetearyl-alcohol",
+      "caprylic-capric-triglyceride",
+      "ceramide-np",
+      "ceramide-ap",
+      "ceramide-eop",
+      "cholesterol",
+      "phytosphingosine",
+      "sodium-hyaluronate",
+      "petrolatum",
+      "dimethicone",
+      "ceteareth-20",
+      "carbomer",
+      "xanthan-gum",
+      "phenoxyethanol"
+    ],
+    "actives": []
+  },
+  {
+    "id": "23-oat-comfort-lotion",
+    "file": "public/samples/23-oat-comfort-lotion.jpg",
+    "name": "Oat Comfort Lotion",
+    "brand": "Oat & Ivy",
+    "difficulty": "everyday",
+    "type": "moisturizer",
+    "ingredients": [
+      "water",
+      "glycerin",
+      "colloidal-oatmeal",
+      "isopropyl-palmitate",
+      "cetyl-alcohol",
+      "dimethicone",
+      "butyrospermum-parkii-butter",
+      "allantoin",
+      "panthenol",
+      "glyceryl-stearate",
+      "peg-100-stearate",
+      "phenoxyethanol"
+    ],
+    "actives": []
+  },
+  {
+    "id": "24-water-gel-cream",
+    "file": "public/samples/24-water-gel-cream.jpg",
+    "name": "Water Gel Cream",
+    "brand": "Petal Logic",
+    "difficulty": "tough",
+    "type": "moisturizer",
+    "ingredients": [
+      "water",
+      "dimethicone",
+      "glycerin",
+      "squalane",
+      "sodium-hyaluronate",
+      "niacinamide",
+      "trehalose",
+      "dimethicone-crosspolymer",
+      "polyacrylate-13",
+      "hydrogenated-polyisobutene",
+      "polysorbate-20",
+      "phenoxyethanol",
+      "parfum"
+    ],
+    "actives": [
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "25-retinal-night-cream",
+    "file": "public/samples/25-retinal-night-cream.jpg",
+    "name": "Retinal Renewal Night Cream",
+    "brand": "Halo Botanics",
+    "difficulty": "everyday",
+    "type": "moisturizer",
+    "ingredients": [
+      "water",
+      "caprylic-capric-triglyceride",
+      "glycerin",
+      "butyrospermum-parkii-butter",
+      "retinal",
+      "niacinamide",
+      "squalane",
+      "cetearyl-alcohol",
+      "glyceryl-stearate",
+      "tocopherol",
+      "ceramide-np",
+      "xanthan-gum",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "retinoid",
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "26-rosehip-face-oil",
+    "file": "public/samples/26-rosehip-face-oil.jpg",
+    "name": "Rosehip Face Oil",
+    "brand": "Fernhaus",
+    "difficulty": "clean",
+    "type": "oil",
+    "ingredients": [
+      "rosa-canina-fruit-oil",
+      "simmondsia-chinensis-seed-oil",
+      "squalane",
+      "tocopherol",
+      "bakuchiol",
+      "citrus-aurantium-dulcis-peel-oil",
+      "limonene",
+      "linalool"
+    ],
+    "actives": []
+  },
+  {
+    "id": "27-mineral-sunscreen",
+    "file": "public/samples/27-mineral-sunscreen.jpg",
+    "name": "Daily Mineral Sunscreen",
+    "brand": "Dewline",
+    "difficulty": "everyday",
+    "type": "spf",
+    "ingredients": [
+      "zinc-oxide",
+      "titanium-dioxide",
+      "water",
+      "caprylic-capric-triglyceride",
+      "glycerin",
+      "dimethicone",
+      "cetyl-peg-ppg-10-1-dimethicone",
+      "sodium-chloride",
+      "tocopherol",
+      "phenoxyethanol",
+      "ethylhexylglycerin"
+    ],
+    "actives": []
+  },
+  {
+    "id": "28-invisible-fluid-spf50",
+    "file": "public/samples/28-invisible-fluid-spf50.jpg",
+    "name": "Invisible Fluid SPF 50",
+    "brand": "Lumen Lab",
+    "difficulty": "clean",
+    "type": "spf",
+    "ingredients": [
+      "water",
+      "homosalate",
+      "avobenzone",
+      "octocrylene",
+      "octisalate",
+      "bis-ethylhexyloxyphenol-methoxyphenyl-triazine",
+      "alcohol-denat",
+      "glycerin",
+      "silica",
+      "niacinamide",
+      "tocopherol",
+      "disodium-edta",
+      "phenoxyethanol"
+    ],
+    "actives": [
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "29-hydrating-moisturizer-spf40",
+    "file": "public/samples/29-hydrating-moisturizer-spf40.jpg",
+    "name": "Dewy Day Moisturizer",
+    "brand": "Petal Logic",
+    "difficulty": "tough",
+    "type": "spf",
+    "ingredients": [
+      "avobenzone",
+      "homosalate",
+      "octisalate",
+      "octocrylene",
+      "water",
+      "glycerin",
+      "butylene-glycol",
+      "sodium-hyaluronate",
+      "ceramide-np",
+      "niacinamide",
+      "dimethicone",
+      "cetearyl-alcohol",
+      "phenoxyethanol",
+      "ethylhexylglycerin"
+    ],
+    "actives": [
+      "niacinamide"
+    ]
+  },
+  {
+    "id": "30-rich-barrier-balm",
+    "file": "public/samples/30-rich-barrier-balm.jpg",
+    "name": "Ultra Rich Barrier Balm",
+    "brand": "Northfold",
+    "difficulty": "everyday",
+    "type": "moisturizer",
+    "ingredients": [
+      "petrolatum",
+      "mineral-oil",
+      "cera-alba",
+      "lanolin",
+      "butyrospermum-parkii-butter",
+      "squalane",
+      "panthenol",
+      "tocopherol",
+      "ceramide-np"
+    ],
+    "actives": []
+  }
+]

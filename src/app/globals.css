@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Colour tokens as RGB channels. "Lab report meets pharmacy label":
+ * paper, ink, one cobalt accent, and three status colours.
+ * Every text pairing is checked for WCAG AA (4.5:1+) in tests/contrast.test.ts.
+ */
+:root {
+  --bg: 244 242 236;          /* paper  #F4F2EC */
+  --surface: 250 249 245;     /* #FAF9F5 */
+  --surface-2: 234 231 222;   /* #EAE7DE */
+  --ink: 20 20 20;            /* #141414 */
+  --muted: 85 83 77;          /* #55534D */
+  --line: 201 197 186;        /* hairline rules #C9C5BA */
+
+  --accent: 45 75 255;        /* electric cobalt #2D4BFF */
+  --accent-ink: 45 75 255;
+  --accent-soft: 227 231 255;
+  --on-accent: 244 242 236;
+
+  --ok: 11 110 51;            /* works well #0B6E33 */
+  --ok-soft: 220 236 222;
+  --warn: 138 90 0;           /* use apart  #8A5A00 */
+  --warn-soft: 245 232 200;
+  --bad: 179 38 30;           /* avoid      #B3261E */
+  --bad-soft: 247 222 218;
+
+  color-scheme: light;
+}
+
+.dark {
+  --bg: 20 20 20;             /* ink #141414 */
+  --surface: 28 28 28;        /* #1C1C1C */
+  --surface-2: 38 38 38;      /* #262626 */
+  --ink: 244 242 236;         /* paper */
+  --muted: 169 166 158;       /* #A9A69E */
+  --line: 58 57 54;           /* #3A3936 */
+
+  --accent: 45 75 255;        /* same cobalt for fills */
+  --accent-ink: 140 157 255;  /* #8C9DFF: cobalt as text, lifted for AA on ink */
+  --accent-soft: 24 32 74;
+  --on-accent: 244 242 236;
+
+  --ok: 92 214 140;           /* #5CD68C */
+  --ok-soft: 14 42 26;
+  --warn: 245 183 64;         /* #F5B740 */
+  --warn-soft: 48 36 10;
+  --bad: 255 128 116;         /* #FF8074 */
+  --bad-soft: 56 20 18;
+
+  color-scheme: dark;
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "tnum";
+  }
+  h1, h2, h3 {
+    @apply font-display;
+    letter-spacing: -0.025em;
+  }
+  code, kbd, samp, pre {
+    @apply font-mono;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 2px;
+    border-radius: 0;
+  }
+  ::selection {
+    background: rgb(var(--accent));
+    color: rgb(var(--on-accent));
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 border px-5 py-3 font-mono text-xs font-medium
+      uppercase tracking-label transition-colors disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn border-accent bg-accent text-accent-on hover:border-ink hover:bg-ink hover:text-bg;
+  }
+  .btn-ghost {
+    @apply btn border-ink bg-transparent text-ink hover:bg-ink hover:text-bg;
+  }
+  .card {
+    @apply border border-line bg-surface;
+  }
+  /* Small uppercase spec-sheet label */
+  .label {
+    @apply font-mono text-[11px] font-medium uppercase leading-none tracking-label text-muted;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] font-medium uppercase tracking-label text-accent-ink;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 border border-current px-2 py-1 font-mono text-[11px] font-medium uppercase
+      leading-none tracking-wider;
+  }
+  /* Hairline graph-paper grid (drawn lines, not a visual gradient) */
+  .grid-paper {
+    background-image:
+      linear-gradient(to right, rgb(var(--line) / 0.55) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(var(--line) / 0.55) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

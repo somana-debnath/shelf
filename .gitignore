@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+.env*.local
+eval/.cache/
+*.traineddata
+scripts/.frames/
+eval/.last-run.log
+tsconfig.tsbuildinfo
