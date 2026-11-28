@@ -1,20 +1,24 @@
 import type { Metadata, Viewport } from "next";
-import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import "./globals.css";
 
-const grotesk = Space_Grotesk({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+// Self-hosted (OFL, licences in ./fonts) so builds never depend on fetching Google Fonts.
+// Latin-subset variable fonts, taken from Google Fonts.
+const grotesk = localFont({
+  src: "./fonts/SpaceGrotesk-Variable-latin.woff2",
+  weight: "300 700",
   variable: "--font-grotesk",
   display: "swap",
+  fallback: ["ui-sans-serif", "system-ui", "sans-serif"],
 });
-const mono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "700"],
+const mono = localFont({
+  src: "./fonts/JetBrainsMono-Variable-latin.woff2",
+  weight: "100 800",
   variable: "--font-mono",
   display: "swap",
+  fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
 });
 
 export const metadata: Metadata = {

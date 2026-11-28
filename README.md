@@ -138,7 +138,9 @@ Per-image results are in [`eval/RESULTS.md`](eval/RESULTS.md). Last run: 2026-11
 - **Tailwind CSS** with design tokens for a light “lab report” theme and an ink-dark theme. Every
   text/background pair, including the three status colours, is checked for **WCAG AA** in the test suite
   ([`contrast.test.ts`](tests/contrast.test.ts)).
-- **Space Grotesk** (headings) + **JetBrains Mono** (labels, ingredient lists, data) via `next/font`.
+- **Space Grotesk** (headings) + **JetBrains Mono** (labels, ingredient lists, data), self-hosted as variable
+  fonts via `next/font/local` (OFL, licences in [`src/app/fonts`](src/app/fonts)), so builds never fetch from
+  Google Fonts.
 - **Tesseract.js** for in-browser OCR; **html-to-image** for the routine PNG export; **Framer Motion** in the
   routine card.
 - **Vitest** + Testing Library: 177 tests across the matcher, extraction, paste handling, type detection, pair
